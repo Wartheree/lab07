@@ -1,0 +1,51 @@
+Execute command: [
+  `which`
+  `cmake`
+]
+[/home/danila/Wartheree/workspace/projects/lab07]> "which" "cmake"
+/usr/bin/cmake
+Execute command: [
+  `cmake`
+  `--version`
+]
+[/home/danila/Wartheree/workspace/projects/lab07]> "cmake" "--version"
+cmake version 3.31.6
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+Execute command: [
+  `cmake`
+  `--build`
+  `/home/danila/Wartheree/workspace/projects/lab07/_builds/default`
+  `--`
+]
+[/home/danila/Wartheree/workspace/projects/lab07]> "cmake" "--build" "/home/danila/Wartheree/workspace/projects/lab07/_builds/default" "--"
+CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+-- [polly] Used toolchain: Default
+
+
+-- Configuring done (0.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/danila/Wartheree/workspace/projects/lab07/_builds/default
+[ 16%] Built target print
+[ 33%] Built target demo
+[ 50%] Built target gtest
+[ 66%] Built target gmock
+[ 83%] Built target gmock_main
+[100%] Built target gtest_main
+Execute command: [
+  `ctest`
+]
+[/home/danila/Wartheree/workspace/projects/lab07/_builds/default]> "ctest"
+*********************************
+No test configuration file found!
+*********************************
+Usage
+
+  ctest [options]
+
